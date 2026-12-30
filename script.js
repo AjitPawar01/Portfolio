@@ -4,7 +4,7 @@ const SITE = {
     links: {
         linkedin: "https://www.linkedin.com/in/ajit-pawar-3a1854257",
         github: "https://github.com/AjitPawar01",
-        resume: "https://drive.google.com/file/d/1gmDIjNLaBAJebvBe17UrGyqUoKApqJH4/view?usp=sharing"
+        resume: "https://drive.google.com/file/d/1Clg4nulcdPCDXPtspSkEgTr8ddaN4LhO/view?usp=drivesdk"
     },
     projects: [
         {
